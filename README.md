@@ -10,5 +10,6 @@
 # Second Quarter
 - [Student Performance Evaluator](q2/student_performance_evaluator.py)
 - [The Canteen Purchase Calculator](q2/canteen_purchase_calculator.py)
-- [Programming Exercises ONE](q2/programming_exercises.py)
-- [Programming Exercises TWO](q2/programming_exercises_2.py)
+- [Programming Exercises 1](q2/programming_exercises.py)
+- [Programming Exercises 2](q2/programming_exercises_2.py)
+- [Programming Exercises 3](q2/programming_exercises_3.py)
